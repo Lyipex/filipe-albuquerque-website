@@ -2,16 +2,16 @@ export default function Method() {
   return (
     <section
       id="metodo"
-      className="bg-ink px-6 py-section text-paper lg:px-10 xl:px-14"
+      className="bg-surface px-6 py-section text-ink lg:px-10 xl:px-14"
     >
       <div className="mx-auto max-w-editorial">
         {/* Identificação da seção */}
-        <p data-motion="reveal" className="text-sm font-medium text-paper/50">
+        <p data-motion="reveal" className="text-sm font-medium text-ink/60">
           Nº 05 - Método
         </p>
 
         {/* Título */}
-        <div data-motion="reveal" data-motion-delay="40" className="mt-8 border-t border-paper/15 pt-6">
+        <div data-motion="reveal" data-motion-delay="40" className="mt-8 border-t border-ink/15 pt-6">
           <h2 className="max-w-4xl text-section-title font-medium leading-[1.08] text-balance tracking-[-0.045em]">
             Engenharia também é uma{" "}
             <span className="font-editorial font-normal">forma de pensar.</span>
@@ -23,11 +23,11 @@ export default function Method() {
           <div className="hidden lg:block" aria-hidden="true" />
 
           <div>
-            <p className="max-w-[50ch] text-lead leading-[1.6] text-paper">
+            <p className="max-w-[50ch] text-lead leading-[1.6] text-ink">
               Antes de pensar em telas, procuro entender o problema.
             </p>
 
-            <p className="mt-5 max-w-[60ch] text-body leading-[1.75] text-paper/65">
+            <p className="mt-5 max-w-[60ch] text-body leading-[1.75] text-ink/65">
               Organização, clareza e revisão fazem parte do processo tanto
               quanto design e código.
             </p>
@@ -35,23 +35,23 @@ export default function Method() {
         </div>
 
         {/* Princípios */}
-        <div data-motion="reveal" data-motion-delay="80" className="mt-section-gap border-t border-paper/15">
-          <div className="grid border-b border-paper/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
-            <span className="text-sm text-paper/50">01</span>
+        <div data-motion="reveal" data-motion-delay="80" className="mt-section-gap border-t border-ink/15">
+          <div className="grid border-b border-ink/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
+            <span className="text-sm text-ink/60">01</span>
             <p className="mt-2 text-xl font-medium md:mt-0">
               Mapear antes de desenhar
             </p>
           </div>
 
-          <div className="grid border-b border-paper/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
-            <span className="text-sm text-paper/50">02</span>
+          <div className="grid border-b border-ink/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
+            <span className="text-sm text-ink/60">02</span>
             <p className="mt-2 text-xl font-medium md:mt-0">
               Padronizar para manter
             </p>
           </div>
 
-          <div className="grid border-b border-paper/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
-            <span className="text-sm text-paper/50">03</span>
+          <div className="grid border-b border-ink/15 py-7 md:grid-cols-[5rem_1fr] md:items-center">
+            <span className="text-sm text-ink/60">03</span>
             <p className="mt-2 text-xl font-medium md:mt-0">
               Revisar com critério
             </p>

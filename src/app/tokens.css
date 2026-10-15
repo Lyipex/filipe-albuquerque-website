@@ -1,10 +1,11 @@
-/* Marginália: approved values, exposed through Tailwind v4 CSS-first theme. */
+/* Marginália: experimental Deep Forest palette, exposed through Tailwind v4. */
 :root {
-  --paper: #F3F0EA;
-  --ink: #414042;
-  --moss: #626044;
-  --gray: #898989;
-  --brown: #49372F;
+  --paper: #000302;
+  --ink: #E8DDC9;
+  --moss: #91B8A8;
+  --gray: var(--moss);
+  --brown: var(--ink);
+  --surface: #092820;
   --duration-interaction: 220ms;
   --duration-portrait: 500ms;
   --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -30,6 +31,7 @@
   --color-moss: var(--moss);
   --color-gray: var(--gray);
   --color-brown: var(--brown);
+  --color-surface: var(--surface);
   --color-action: var(--moss);
   --color-action-hover: var(--brown);
   --color-rule: color-mix(in srgb, var(--ink) 20%, transparent);

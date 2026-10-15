@@ -37,7 +37,7 @@ button {
   font: inherit;
 }
 
-/* Foco consistente, inclusive em superfícies Papel e Tinta. */
+/* Foco consistente nas superfícies principal e secundária. */
 :where(a, button, summary):focus-visible {
   outline: var(--focus-width) solid var(--focus-color, currentColor);
   outline-offset: var(--focus-offset);
@@ -174,18 +174,18 @@ button {
   }
   .action-primary:is(:hover, :active) { background: var(--brown); }
   .action-primary[data-tone="inverse"] {
-    --focus-color: var(--paper);
-    color: var(--ink);
-    background: var(--paper);
+    --focus-color: var(--moss);
+    color: var(--paper);
+    background: var(--moss);
   }
   .action-primary[data-tone="inverse"]:is(:hover, :active) {
-    background: color-mix(in srgb, var(--paper) 90%, var(--ink));
+    background: var(--brown);
   }
   .action-secondary { color: var(--moss); border-bottom: 1px solid currentColor; }
   .action-secondary:is(:hover, :active) { color: var(--brown); }
   .action-text { color: inherit; font-weight: inherit; }
   .action-text:is(:hover, :active) { color: var(--moss); }
-  .action-text[data-tone="inverse"]:is(:hover, :active) { color: var(--paper); }
+  .action-text[data-tone="inverse"]:is(:hover, :active) { color: var(--moss); }
   .control {
     min-height: var(--spacing-control);
     border-radius: var(--radius-control);
