@@ -2,6 +2,7 @@ import Header from '@/components/Header';
 import MotionLayer from '@/components/MotionLayer';
 import Hero from '@/components/Hero';
 import FeaturedProject from '@/components/FeaturedProject';
+import Process from '@/components/Process';
 import About from '@/components/About';
 import ContactCTA from '@/components/ContactCTA';
 
@@ -20,6 +21,7 @@ export default function Home() {
         <Hero />
         <FeaturedProject />
         <About/>
+        <Process />
       </main>
       <ContactCTA />
       <MotionLayer />

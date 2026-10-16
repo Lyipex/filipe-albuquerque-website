@@ -1,9 +1,12 @@
+import HeroMesh from "./HeroMesh";
+import styles from "./Authorial.module.css";
 import ActionLink from "./ActionLink";
 
 export default function Hero() {
   return (
-    <section id="inicio" tabIndex={-1} aria-labelledby="inicio-title" className="bg-paper px-gutter pb-section pt-32 text-ink lg:pt-36">
-      <div className="mx-auto max-w-editorial">
+    <section id="inicio" tabIndex={-1} aria-labelledby="inicio-title" className={`${styles.hero} bg-paper px-gutter pb-section pt-32 text-ink lg:pt-36`}>
+      <HeroMesh />
+      <div className="relative mx-auto max-w-editorial">
         <p data-motion="hero" className="text-xs font-medium uppercase tracking-eyebrow text-moss">Nº 01 — Desenvolvimento web</p>
         <h1 id="inicio-title" data-motion="hero" data-motion-delay="70" className="mt-6 max-w-hero text-display font-medium leading-display tracking-display text-balance">
           Desenvolvimento web para negócios que valorizam uma <span className="font-editorial font-normal italic tracking-normal text-moss">boa presença digital.</span>

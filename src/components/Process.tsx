@@ -1,3 +1,5 @@
+import styles from "./Authorial.module.css";
+
 const steps = [
   {
     number: "01",
@@ -37,64 +39,32 @@ const steps = [
 ];
 
 export default function Process() {
+  const groups = [steps.slice(0, 1), steps.slice(1, 2), steps.slice(2, 3), steps.slice(3)];
+
   return (
-    <section
-      id="processo"
-      className="bg-paper px-6 py-section text-ink lg:px-10 xl:px-14"
-    >
-      <div className="mx-auto max-w-editorial">
-        {/* Identificação da seção */}
-        <p data-motion="reveal" className="text-sm font-medium text-ink/60">
-          Nº 06 - Processo
-        </p>
-
-        {/* Título */}
-        <div data-motion="reveal" data-motion-delay="40" className="mt-8 border-t border-ink/15 pt-6">
-          <h2 className="max-w-4xl text-section-title font-medium leading-[1.08] text-balance tracking-[-0.045em]">
-            Do primeiro contato ao{" "}
-            <span className="font-editorial font-normal">site publicado.</span>
+    <section id="processo" tabIndex={-1} aria-labelledby="processo-title" className="bg-paper px-gutter py-section text-ink">
+      <div className="mx-auto max-w-editorial border-t border-rule pt-6">
+        <p data-motion="reveal" className="text-sm font-medium text-moss">Nº 04 — Processo</p>
+        <div data-motion="reveal" className={styles.processIntro}>
+          <h2 id="processo-title" className="text-section-title font-medium leading-display tracking-display text-balance">
+            Do primeiro contato ao <span className="font-editorial font-normal">site publicado.</span>
           </h2>
-        </div>
-
-        {/* Introdução */}
-        <div data-motion="reveal" data-motion-delay="80" className="mt-section-gap grid gap-8 lg:grid-cols-2 lg:gap-editorial-gap">
-          <div className="hidden lg:block" aria-hidden="true" />
-
-          <p className="max-w-[60ch] text-lead leading-[1.6] text-ink/70">
-            Um processo claro para você saber o que estamos fazendo, o que
-            acontece em seguida e o que precisa ser aprovado em cada etapa.
+          <p className="max-w-[60ch] text-body leading-copy text-ink/80">
+            Um processo claro para você saber o que estamos fazendo, o que acontece em seguida e o que precisa ser aprovado em cada etapa.
           </p>
         </div>
-
-        {/* Etapas */}
-        <ol data-motion="reveal" data-motion-delay="80" className="mt-section-gap border-t border-ink/15">
-          {steps.map((step) => (
-            <li
-              key={step.number}
-              className="grid gap-5 border-b border-ink/15 py-8 md:grid-cols-[4rem_minmax(0,0.75fr)_minmax(0,1fr)] md:gap-8"
-            >
-              <span className="text-sm text-ink/60">
-                {step.number}
-              </span>
-
-              <div>
-                <h3 className="text-xl font-medium">
-                  {step.title}
-                </h3>
-
-                <p className="mt-3 max-w-[38ch] text-body leading-[1.7] text-ink/65">
-                  {step.description}
-                </p>
-              </div>
-
-              <div className="md:border-l md:border-ink/15 md:pl-8">
-                <p className="text-sm text-ink/60">
-                  Você recebe
-                </p>
-
-                <p className="mt-2 text-base font-medium text-ink">
-                  {step.delivery}
-                </p>
+        <ol className={styles.steps}>
+          {groups.map((group, index) => (
+            <li key={group[0].number} data-motion="reveal" className={styles.step}>
+              <span aria-hidden="true" className={styles.stepNumber}>0{index + 1}</span>
+              <div className={styles.stepBody}>
+                {group.map((step) => (
+                  <div key={step.number}>
+                    <h3 className="text-xl font-medium tracking-title">{step.title}</h3>
+                    <p className="mt-3 max-w-[48ch] text-body leading-7 text-ink/80">{step.description}</p>
+                    <p className="mt-4 text-sm leading-6"><span className="text-moss">Você recebe</span><br />{step.delivery}</p>
+                  </div>
+                ))}
               </div>
             </li>
           ))}

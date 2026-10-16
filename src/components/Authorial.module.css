@@ -1,0 +1,56 @@
+/* Local experiment: all colors and typography inherit the existing identity. */
+.hero { position: relative; isolation: isolate; overflow: hidden; }
+.mesh {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  inset: 1rem -5% 0 25%;
+  color: var(--moss);
+  opacity: .19;
+  mask-image: linear-gradient(110deg, transparent 5%, #000 95%);
+}
+.mesh svg { width: 100%; height: 100%; }
+
+.projects { display: grid; gap: 2.5rem; margin-top: 2rem; }
+.project { min-width: 0; }
+.projectVisual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: color-mix(in srgb, var(--moss) 8%, var(--paper));
+}
+.projectCode { font-size: clamp(2.5rem, 5vw, 5rem); font-weight: 500; letter-spacing: -.06em; }
+.projectCopy { max-width: 48ch; }
+.projectTitle { margin-top: .5rem; font-size: 1.5rem; font-weight: 500; line-height: 1.15; letter-spacing: -.025em; }
+.project:first-child .projectTitle { font-size: var(--text-project-title); }
+
+.service { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); align-items: center; gap: 1.25rem; padding: 1.25rem 0; border-bottom: 1px solid var(--color-rule); }
+.serviceDrawing { width: 100%; color: var(--moss); }
+.processIntro { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+.steps { margin-top: 2rem; display: grid; column-gap: 3rem; }
+.step { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: 1rem; border-top: 1px solid var(--color-rule); padding: 1.5rem 0; }
+.stepNumber { font-size: 3.25rem; font-weight: 400; line-height: 1; letter-spacing: -.06em; font-variant-numeric: tabular-nums; color: var(--moss); }
+.stepBody { display: grid; gap: 1.5rem; padding-top: .3rem; }
+
+@media (min-width: 768px) {
+  .projects { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); column-gap: clamp(2rem, 5vw, 4.5rem); row-gap: 2rem; align-items: start; }
+  .project:first-child { grid-row: span 2; }
+  .project:first-child .projectVisual { aspect-ratio: 4 / 5; }
+  .project:not(:first-child) .projectVisual { aspect-ratio: 2.7 / 1; }
+  .project:not(:first-child) .projectCode { font-size: 2.5rem; }
+  .project:nth-child(2) { padding-top: 2.5rem; }
+  .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .step { grid-template-columns: 4.5rem minmax(0, 1fr); padding: 1.75rem 0; }
+  .step:nth-child(even) { padding-left: 1.5rem; }
+  .stepNumber { font-size: 4.5rem; }
+  .processIntro { grid-template-columns: 1fr 1fr; gap: var(--spacing-editorial-gap); align-items: start; }
+}
+
+@media (min-width: 768px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .mesh { transform: translate(var(--mesh-x, 0px), var(--mesh-y, 0px)); transition: transform 900ms ease-out; }
+  .meshAmbient { transform-origin: center; animation: mesh-drift 18s ease-in-out infinite alternate; }
+  @keyframes mesh-drift { from { transform: translate(-2px, 0) rotate(-.3deg); } to { transform: translate(3px, 4px) rotate(.3deg); } }
+}
