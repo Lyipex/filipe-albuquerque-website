@@ -1,0 +1,21 @@
+
+> filipe-albuquerque@0.1.0 lint
+> eslint
+
+
+/home/albuquerque/1. Sites/filipe-albuquerque-website-editorial/src/components/ProjectCarousel.tsx
+  64:42  error  Error: Cannot call impure function during render
+
+`Date.now` is an impure function. Calling an impure function can produce unstable results that update unpredictably when the component happens to re-render. (https://react.dev/reference/rules/components-and-hooks-must-be-pure#components-and-hooks-must-be-idempotent).
+
+/home/albuquerque/1. Sites/filipe-albuquerque-website-editorial/src/components/ProjectCarousel.tsx:64:42
+  62 |           const dx = touch.clientX - start.x;
+  63 |           if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(touch.clientY - start.y) * 1.5) {
+> 64 |             suppressClickUntil.current = Date.now() + 450;
+     |                                          ^^^^^^^^^^ Cannot call impure function
+  65 |             selectProject(active + (dx < 0 ? 1 : -1));
+  66 |           }
+  67 |         }}  react-hooks/purity
+
+✖ 1 problem (1 error, 0 warnings)
+

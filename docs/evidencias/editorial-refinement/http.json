@@ -1,0 +1,30 @@
+{
+  "/": {
+    "status": 200,
+    "bytes": 73307
+  },
+  "home": {
+    "h1": 1,
+    "missingAnchorTargets": [],
+    "heroPreserved": true,
+    "numberingRemoved": true,
+    "desktopAndMobileControls": true,
+    "disclaimerPresent": true
+  },
+  "/privacidade": {
+    "status": 200,
+    "bytes": 46679
+  },
+  "/robots.txt": {
+    "status": 200,
+    "bytes": 99
+  },
+  "/sitemap.xml": {
+    "status": 200,
+    "bytes": 247
+  },
+  "/images/editorial-paper.svg": {
+    "status": 200,
+    "bytes": 444
+  }
+}

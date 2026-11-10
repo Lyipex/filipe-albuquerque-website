@@ -18,7 +18,7 @@
   pointer-events: none;
   transform: scaleX(0);
   transform-origin: left center;
-  transition: transform 225ms var(--motion-ease);
+  transition: transform 425ms var(--motion-ease);
 }
 
 .link:is(:focus-visible, :active) .underline::after {
@@ -39,7 +39,7 @@
 
 @media (min-width: 64rem) and (prefers-reduced-motion: no-preference) {
   .link {
-    animation: navigation-enter 600ms var(--motion-ease) both;
+    animation: navigation-enter 850ms var(--motion-ease) both;
   }
 
   .link:nth-child(2) { animation-delay: 90ms; }

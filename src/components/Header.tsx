@@ -11,14 +11,14 @@ export default function Header() {
         <a
           href="#sobre"
           className="flex min-h-control flex-col justify-center"
-          aria-label="Filipe Brito Albuquerque - Sobre"
+          aria-label="Filipe Albuquerque - Sobre"
         >
           <span className="text-brand font-semibold uppercase tracking-brand text-ink">
-            Filipe Brito Albuquerque
+            Filipe Albuquerque
           </span>
 
           <span className="mt-1.5 text-brand-caption font-medium uppercase tracking-brand-caption text-ink/80">
-            Sites e soluções digitais
+            Engenharia digital
           </span>
         </a>
 

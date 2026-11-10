@@ -1,5 +1,13 @@
 # Imagens temporárias das prévias
 
+## Atualização — galeria cinematográfica, 06/11/2026
+
+A galeria atual exibe diretamente as fotografias de óculos e arquitetura listadas abaixo, com seus créditos e identificação como imagens de referência. Não são capturas dos sites. As composições de interface anteriores permanecem no código histórico, fora da galeria ativa.
+
+Joyce Machado × Efeito Cazu aparece primeiro, identificado como site em desenvolvimento. O responsável autorizou uma composição tipográfica provisória para “Dualidade Criativa” e informou que adicionará os materiais posteriormente. Não foi gerada uma imagem ou captura de site para esse projeto, nem adotada uma identidade visual como definitiva.
+
+O texto seguinte preserva o histórico dos assets e das composições anteriores.
+
 As composições de e-commerce de óculos e arquitetura são referências ilustrativas locais. Não são capturas de sites publicados, trabalhos entregues ou projetos da arquiteta. As imagens foram pesquisadas a pedido do proprietário para testar o portfólio antes de desenvolver os sites.
 
 - `public/images/preview-oculos-kaboompics.jpg`: fotografia ativa dos óculos, Kaboompics, Pexels. https://www.pexels.com/photo/stylish-eyeglasses-placed-on-beige-surface-4226877/

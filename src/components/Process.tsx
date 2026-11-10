@@ -45,7 +45,7 @@ export default function Process() {
       <div className="mx-auto max-w-editorial">
         {/* Identificação da seção */}
         <p data-motion="reveal" className="text-sm font-medium text-ink/60">
-          Nº 06 - Processo
+          Processo
         </p>
 
         {/* Título */}

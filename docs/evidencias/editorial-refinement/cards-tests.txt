@@ -1,0 +1,57 @@
+✔ normaliza campos, ordena serviços e prepara conteúdo com Reply-To só para e-mail (1.705529ms)
+✔ rejeita nome/canal/contato inválidos, cabeçalhos injetados, serviços e limites (0.322835ms)
+✔ aceite exige confirmação do provedor e reconhece repetição sem enviar outra mensagem (19.864377ms)
+✔ falha seguida de nova tentativa mantém a mesma chave de idempotência (1.451686ms)
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_SIMULATION_REJECTED' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_FROM_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_ALLOWED_ORIGIN' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_HASH_SECRET' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'UPSTASH_REDIS_REST_URL' }
+[contact:init] {
+  code: 'CONTACT_CONFIG_MISSING',
+  variable: 'UPSTASH_REDIS_REST_TOKEN'
+}
+[contact:init] { code: 'CONTACT_ORIGIN_INVALID', variable: 'CONTACT_ALLOWED_ORIGIN' }
+[contact:init] { code: 'CONTACT_HOSTING_UNRECOGNIZED' }
+✔ reserva simultânea bloqueia repetição enquanto o primeiro envio está em andamento (4.768605ms)
+✔ bloqueia excesso por contato e IP no contrato do guard, com Retry-After (2.559797ms)
+✔ validação no servidor, origem, honeypot, JSON, tamanho e IP confiável (3.239632ms)
+✔ lê corpo com limite mesmo sem Content-Length (0.759788ms)
+✔ falha fechada sem configuração ou sem Redis; não expõe dados no retorno (0.608249ms)
+✔ confirma após aceite mesmo que a persistência posterior falhe (0.569495ms)
+✔ transporte Resend usa destino explícito, From autorizado e cabeçalho de idempotência (1.005135ms)
+✔ transporte Redis envia comandos atômicos sem campos/IP em texto aberto e trata erros (0.901909ms)
+✔ modo de simulação nunca ativa na Vercel ou em produção (1.020104ms)
+✔ Netlify exige seu IP confiável e mantém origem e hash por IP no rate limiting (2.344026ms)
+✔ destinatário ausente ou inválido não cria transporte Resend (0.29413ms)
+✔ runtime Netlify exige destinatário válido e preserva configurações de segurança (2.75539ms)
+✔ diagnóstico de inicialização registra só códigos e nomes, mantendo o 503 genérico (5.330516ms)
+✔ galeria: Arquitetura inicia em destaque, seguida por Joyce e Loja; todos podem ser selecionados (9.24321ms)
+✔ galeria: não publica CTA comercial, detalhes inexistentes, descrições longas ou formatos pendentes (1.482735ms)
+✔ galeria: referências e conceito tipográfico não são apresentados como capturas (1.332579ms)
+✔ galeria: captura fornecida usa sua imagem e sua identificação, sem inventar formatos (0.722266ms)
+✔ galeria: um único projeto continua selecionável e lista vazia não gera controles (1.396601ms)
+✔ SEO: production/production mantém metadados e cabeçalhos consistentes (288.524312ms)
+✔ SEO: production/deploy-preview mantém metadados e cabeçalhos consistentes (269.06682ms)
+✔ SEO: production/branch-deploy mantém metadados e cabeçalhos consistentes (273.080628ms)
+✔ SEO: development/dev mantém metadados e cabeçalhos consistentes (271.395997ms)
+✔ SEO: production/Node local mantém metadados e cabeçalhos consistentes (273.398832ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1635.529637

@@ -4,7 +4,6 @@ import Hero from '@/components/Hero';
 import FeaturedProject from '@/components/FeaturedProject';
 import About from '@/components/About';
 import Services from '@/components/Services';
-import ServiceMotion from '@/components/ServiceMotion';
 import ContactCTA from '@/components/ContactCTA';
 
 export default function Home() {
@@ -26,7 +25,6 @@ export default function Home() {
       </main>
       <ContactCTA />
       <MotionLayer />
-      <ServiceMotion />
     </>
   );
 }

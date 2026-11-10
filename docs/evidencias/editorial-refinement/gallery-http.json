@@ -1,0 +1,41 @@
+{
+  "httpStatus": 200,
+  "projectHeadings": [
+    "Joyce Machado × Efeito Cazu",
+    "Loja Virtual Conceito",
+    "Site de Arquitetura"
+  ],
+  "slides": [
+    {
+      "label": "1 de 3: Joyce Machado × Efeito Cazu",
+      "hidden": "false",
+      "inert": false
+    },
+    {
+      "label": "2 de 3: Loja Virtual Conceito",
+      "hidden": "true",
+      "inert": true
+    },
+    {
+      "label": "3 de 3: Site de Arquitetura",
+      "hidden": "true",
+      "inert": true
+    }
+  ],
+  "formatControlsWithoutRealCaptures": 0,
+  "missingAnchorTargets": [],
+  "protectedFilesUnchanged": {
+    "src/components/Hero.tsx": true,
+    "src/components/Header.tsx": true,
+    "src/components/Services.tsx": true,
+    "src/components/About.tsx": true,
+    "src/components/ContactCTA.tsx": true,
+    "src/components/ContactForm.tsx": true,
+    "src/app/globals.css": true,
+    "src/app/tokens.css": true,
+    "src/app/page.tsx": true,
+    "package.json": true,
+    "package-lock.json": true
+  },
+  "browserValidation": "Unavailable: The browser access host is unavailable"
+}

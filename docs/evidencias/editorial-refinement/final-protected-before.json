@@ -1,0 +1,13 @@
+{
+  "src/components/ContactCTA.tsx": "3b6f69fdac922c49a552dcb2766d37b770e1aa34f6a34697b66e61cb837a0885",
+  "src/components/ContactForm.tsx": "ae7e4fa7d2a7a18c950080ffaeec2a21f398beaa29eaef809dae5214a8960bb2",
+  "src/components/ContactForm.module.css": "89697b41bc441cfc7a53cb5efd087d2543894822c2cec59a7fa5e60d971c2df5",
+  "src/components/Footer.tsx": "721a52daca00fcf32eda54e5ad09ca3854edae434a9b0378763b006fc4fa0676",
+  "src/components/Footer.module.css": "33dde7e907cc7e432837455014dbf5e76005261ca19343e6a6b64615b81743e2",
+  "src/lib/contact.ts": "0f4a780ef6df4222841a7eeeabfedbf335928d1863230cdd8fba42089ecc467f",
+  "src/lib/site.ts": "011d9c97ca65162f9ed814febe8481dfa7b557abc351fd7ce3a968c9c0af6146",
+  "src/lib/server/contact-handler.ts": "1899c156345d7935eb1a0e70a80a95be2e2d4b12ead7c2ea1ba5eac139f32b6d",
+  "src/components/Portrait.tsx": "0d3bf9c1e6743bf1665fe99c6b4cf917be9e2396369f8f6fb1f52a62f54d60b9",
+  "package.json": "0b3217353c511755729174108115dddaaa209e54edeed3cca1537dba224b730e",
+  "package-lock.json": "cdf9fce3a0cb030e14835f856ed3be8419c0f35f8d84d421899fdf668fab28cd"
+}

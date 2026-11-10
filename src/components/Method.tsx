@@ -7,7 +7,7 @@ export default function Method() {
       <div className="mx-auto max-w-editorial">
         {/* Identificação da seção */}
         <p data-motion="reveal" className="text-sm font-medium text-paper/50">
-          Nº 05 - Método
+          Método
         </p>
 
         {/* Título */}

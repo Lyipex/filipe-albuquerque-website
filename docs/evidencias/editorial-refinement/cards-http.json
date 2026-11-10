@@ -1,0 +1,43 @@
+{
+  "httpStatus": 200,
+  "projectOrder": [
+    "Site de Arquitetura",
+    "Joyce Machado × Efeito Cazu",
+    "Loja Virtual Conceito"
+  ],
+  "initialRanks": [
+    "0",
+    "1",
+    "2"
+  ],
+  "commercialCtaRemoved": true,
+  "protectedFilesUnchanged": {
+    "src/components/Hero.tsx": true,
+    "src/components/Header.tsx": true,
+    "src/components/Services.tsx": true,
+    "src/components/About.tsx": true,
+    "src/components/ContactCTA.tsx": true,
+    "src/components/ContactForm.tsx": true,
+    "src/app/globals.css": true,
+    "src/app/tokens.css": true,
+    "src/app/page.tsx": true,
+    "package.json": true,
+    "package-lock.json": true
+  },
+  "referenceComparison": {
+    "desktopWidthsPercent": [
+      54,
+      28,
+      18
+    ],
+    "desktopHeightsPercent": [
+      100,
+      89,
+      80
+    ],
+    "transitionMs": 1050,
+    "hoverMs": 425,
+    "entranceMs": 850,
+    "renderedComparison": "Unavailable: browser access host is unavailable"
+  }
+}

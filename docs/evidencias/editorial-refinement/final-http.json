@@ -1,0 +1,36 @@
+{
+  "http": {
+    "/": {
+      "status": 200,
+      "bytes": 65717
+    },
+    "/privacidade": {
+      "status": 200,
+      "bytes": 46679
+    },
+    "/images/editorial-paper.svg": {
+      "status": 200,
+      "bytes": 861
+    }
+  },
+  "h1Count": 1,
+  "tabs": 4,
+  "panels": 4,
+  "missingAriaOrAnchorTargets": [],
+  "allImagesHaveAlt": true,
+  "contactPortraitDependenciesPreserved": {
+    "src/components/ContactCTA.tsx": true,
+    "src/components/ContactForm.tsx": true,
+    "src/components/ContactForm.module.css": true,
+    "src/components/Footer.tsx": true,
+    "src/components/Footer.module.css": true,
+    "src/lib/contact.ts": true,
+    "src/lib/site.ts": true,
+    "src/lib/server/contact-handler.ts": true,
+    "src/components/Portrait.tsx": true,
+    "package.json": true,
+    "package-lock.json": true
+  },
+  "responsiveCodeReview": "Breakpoints 767px: galeria principal 86%; tabs em 2 colunas; serviços/sobre em coluna. Dimensões flexíveis, alvos de 44px ou maiores. Sem emulação de viewport.",
+  "browserChecks": "Unavailable: The browser access host is unavailable. Sem validação visual, zoom, gestos, console ou leitor de tela."
+}

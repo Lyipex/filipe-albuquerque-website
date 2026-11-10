@@ -1,0 +1,57 @@
+✔ normaliza campos, ordena serviços e prepara conteúdo com Reply-To só para e-mail (2.078101ms)
+✔ rejeita nome/canal/contato inválidos, cabeçalhos injetados, serviços e limites (0.529256ms)
+✔ aceite exige confirmação do provedor e reconhece repetição sem enviar outra mensagem (19.737017ms)
+✔ falha seguida de nova tentativa mantém a mesma chave de idempotência (1.327043ms)
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_SIMULATION_REJECTED' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_EMAIL_INVALID', variable: 'CONTACT_TO_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'RESEND_API_KEY' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_FROM_EMAIL' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_ALLOWED_ORIGIN' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'CONTACT_HASH_SECRET' }
+[contact:init] { code: 'CONTACT_CONFIG_MISSING', variable: 'UPSTASH_REDIS_REST_URL' }
+[contact:init] {
+  code: 'CONTACT_CONFIG_MISSING',
+  variable: 'UPSTASH_REDIS_REST_TOKEN'
+}
+[contact:init] { code: 'CONTACT_ORIGIN_INVALID', variable: 'CONTACT_ALLOWED_ORIGIN' }
+[contact:init] { code: 'CONTACT_HOSTING_UNRECOGNIZED' }
+✔ reserva simultânea bloqueia repetição enquanto o primeiro envio está em andamento (4.925255ms)
+✔ bloqueia excesso por contato e IP no contrato do guard, com Retry-After (2.767472ms)
+✔ validação no servidor, origem, honeypot, JSON, tamanho e IP confiável (3.121254ms)
+✔ lê corpo com limite mesmo sem Content-Length (0.649926ms)
+✔ falha fechada sem configuração ou sem Redis; não expõe dados no retorno (0.539686ms)
+✔ confirma após aceite mesmo que a persistência posterior falhe (0.456699ms)
+✔ transporte Resend usa destino explícito, From autorizado e cabeçalho de idempotência (0.942953ms)
+✔ transporte Redis envia comandos atômicos sem campos/IP em texto aberto e trata erros (0.828155ms)
+✔ modo de simulação nunca ativa na Vercel ou em produção (0.890664ms)
+✔ Netlify exige seu IP confiável e mantém origem e hash por IP no rate limiting (2.190865ms)
+✔ destinatário ausente ou inválido não cria transporte Resend (0.295321ms)
+✔ runtime Netlify exige destinatário válido e preserva configurações de segurança (2.878013ms)
+✔ diagnóstico de inicialização registra só códigos e nomes, mantendo o 503 genérico (5.292704ms)
+✔ galeria: renderiza os três projetos na ordem aprovada e mantém os inativos inacessíveis (9.52485ms)
+✔ galeria: conceitos não oferecem formatos inexistentes nem capturas pendentes (2.127295ms)
+✔ galeria: uma captura desktop isolada não habilita alternância de formato (0.948854ms)
+✔ galeria: capturas reais dos dois formatos habilitam controles nativos (0.978ms)
+✔ galeria: um único projeto desabilita ambas as setas; lista vazia não cria controles (1.503329ms)
+✔ SEO: production/production mantém metadados e cabeçalhos consistentes (294.32536ms)
+✔ SEO: production/deploy-preview mantém metadados e cabeçalhos consistentes (266.771971ms)
+✔ SEO: production/branch-deploy mantém metadados e cabeçalhos consistentes (262.759111ms)
+✔ SEO: development/dev mantém metadados e cabeçalhos consistentes (272.732535ms)
+✔ SEO: production/Node local mantém metadados e cabeçalhos consistentes (269.717192ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1626.990334

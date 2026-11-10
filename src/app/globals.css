@@ -222,3 +222,20 @@ h1, h2, h3 { overflow-wrap: anywhere; }
     transform: translateX(0);
   }
 }
+
+/* Paper grain is painted behind content on the light page canvas, never as an overlay. */
+body, :where(main > section.bg-paper) {
+  background-image: url("/images/editorial-paper.svg");
+  background-repeat: repeat;
+}
+#projetos { padding-top: clamp(2rem, 4vw, 4rem); }
+
+/* Scope the revised motion to the header and main; Contact keeps its original tokens. */
+:where(header, main) {
+  --duration-interaction: 425ms;
+  --duration-portrait: 850ms;
+  --motion-duration: 850ms;
+  --photo-reveal-duration: 900ms;
+  --hero-duration: 850ms;
+  --project-duration: 1000ms;
+}

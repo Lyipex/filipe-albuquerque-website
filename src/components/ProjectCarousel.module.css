@@ -1,41 +1,3 @@
-.carousel:focus-visible { outline: 2px solid var(--moss); outline-offset: 4px; }
-.viewport { overflow: clip; touch-action: pan-y pinch-zoom; }
-.explorationBar { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-block: 0.5rem; background: var(--paper); }
-.explorationButton { min-height: 44px; padding: 0.5rem 0.75rem; border: 1px solid var(--moss); color: var(--moss); font-size: 0.875rem; cursor: pointer; flex-shrink: 0; }
-.explorationButton[aria-pressed="true"] { background: var(--moss); color: var(--paper); }
-.explorationButton:focus-visible { outline: 2px solid var(--moss); outline-offset: 3px; }
-.slides, .captions { display: grid; }
-.slide { grid-area: 1 / 1; min-width: 0; visibility: hidden; pointer-events: none; }
-.slide[aria-hidden="false"] { visibility: visible; pointer-events: auto; }
-.stage { padding: 1.5rem; background: #e6e3dc; }
-.previewFrame {
-  display: block;
-  width: calc(100% - 2rem);
-  height: clamp(18rem, 62svh, 34rem);
-  margin-inline: auto;
-  overflow: clip;
-  scrollbar-width: thin;
-  scrollbar-color: var(--moss) #e6e3dc;
-  background: var(--paper);
-  color: var(--ink);
-  border: 1px solid var(--color-rule);
-  container-type: inline-size;
-}
-.previewFrame:focus-visible { outline: 2px solid var(--moss); outline-offset: 4px; }
-.previewFrame[data-exploring="true"] { overflow-y: auto; overflow-x: hidden; border-color: var(--moss); }
-@media (min-width: 48rem) {
-  .previewFrame[data-exploring="true"] { width: 100%; height: clamp(20rem, 78svh, 44rem); }
-}
-.screenshot { display: block; width: 100%; height: auto; }
-.previewContent { display: contents; }
-.placeholder { min-height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1rem; padding: 2rem; background: var(--moss); color: var(--paper); }
-.placeholder p { font-size: var(--text-project-title); }
-.navigation { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-bottom: 0.75rem; }
-.controls { display: flex; flex-shrink: 0; gap: 0.5rem; }
-.control { display: inline-flex; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; border: 1px solid var(--moss); color: var(--moss); background: transparent; font-size: 1.25rem; cursor: pointer; }
-.control:hover { background: var(--moss); color: var(--paper); }
-.caption { grid-area: 1 / 1; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding-top: 1.5rem; min-width: 0; visibility: hidden; pointer-events: none; }
-.caption[aria-hidden="false"] { visibility: visible; pointer-events: auto; }
 /* Static, non-interactive compositions for testing the preview before real sites exist. */
 .concept { --preview-accent: #79492f; background: #f5f1e9; color: #30291f; font-family: var(--font-sans); }
 .architecture { --preview-accent: #393f35; background: #eae8e2; }
@@ -60,42 +22,78 @@
 .mockClosing { margin-top: 6cqw; padding: 5cqw 0; border-top: 1px solid #30291f30; }
 .mockClosing > p { max-width: 22ch; font-size: 4.2cqw; line-height: 1.1; letter-spacing: -0.03em; }
 .mockClosing > span { display: block; margin-top: 3cqw; font-size: max(8px, 1cqw); line-height: 1.6; }
+
+/* The attached reference uses a 54/28/18 composition, staggered heights and compact overlays. */
+.section { --motion-duration: 850ms; --motion-rise: 8px; }
+.carousel { --card-gap: .875rem; --gallery-ease: cubic-bezier(.22,.68,.15,1); margin-top: clamp(2rem, 4vw, 3rem); }
+.viewport { overflow: clip; padding: .5rem .375rem 1rem; touch-action: pan-y pinch-zoom; }
+.cards { position: relative; height: clamp(13rem, 26vw, 22rem); }
+.slide { position: absolute; min-width: 0; height: 100%; top: 0; }
+.slide[data-rank="0"] { left: 0; width: calc((100% - 2 * var(--card-gap)) * .54); z-index: 3; }
+.slide[data-rank="1"] { left: calc((100% - 2 * var(--card-gap)) * .54 + var(--card-gap)); width: calc((100% - 2 * var(--card-gap)) * .28); height: 89%; top: 5.5%; z-index: 2; }
+.slide[data-rank="2"] { left: calc((100% - 2 * var(--card-gap)) * .82 + 2 * var(--card-gap)); width: calc((100% - 2 * var(--card-gap)) * .18); height: 80%; top: 10%; z-index: 1; }
+.cards[data-count="1"] .slide { left: 0; width: 100%; }
+.cards[data-count="2"] .slide[data-rank="0"] { width: calc((100% - var(--card-gap)) * .64); }
+.cards[data-count="2"] .slide[data-rank="1"] { left: calc((100% - var(--card-gap)) * .64 + var(--card-gap)); width: calc((100% - var(--card-gap)) * .36); }
+.card { position: absolute; inset: 0; display: block; width: 100%; height: 100%; overflow: hidden; border-radius: 8px; background: #d6c8b9; cursor: pointer; text-align: left; container-type: inline-size; box-shadow: 0 5px 12px #49372f18; color: #fffaf3; }
+.card:focus-visible { outline: 3px solid var(--moss); outline-offset: 3px; }
+.background { object-fit: cover; }
+.slide[data-theme="architecture"] .background { object-position: 52% center; }
+.slide[data-theme="eyewear"] .background { object-position: 62% center; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, #28251e33 0%, transparent 30%, #201f19b8 100%); }
+.cardTitle { position: absolute; left: clamp(1rem, 2.6vw, 2.25rem); right: 1rem; bottom: 3.25rem; margin: 0; color: #fffaf3; pointer-events: none; font-size: clamp(1.6rem, 4.4vw, 3.75rem); max-width: 11ch; font-weight: 400; line-height: 1.04; letter-spacing: -.04em; text-wrap: balance; text-shadow: 0 1px 12px #201f1940; }
+.slide[data-rank="0"] .cardTitle { max-width: 11ch; }
+.slide[data-rank="1"] .cardTitle { left: 1.25rem; font-size: clamp(1.2rem, 2.4vw, 2.15rem); }
+.slide[data-rank="2"] .cardTitle { left: 1rem; font-size: clamp(.95rem, 1.7vw, 1.5rem); }
+.badge { position: absolute; left: 1rem; top: 1rem; max-width: calc(100% - 2rem); border: 1px solid #fffaf370; border-radius: 4px; padding: .35rem .5rem; font-size: clamp(.6rem, .8vw, .7rem); line-height: 1.4; color: #fffaf3; background: #29271f45; }
+.materialLabel { position: absolute; left: clamp(1rem, 2.6vw, 2.25rem); right: .75rem; bottom: 1.25rem; color: #fffaf3; font-size: .6875rem; line-height: 1.5; }
+.slide[data-rank="1"] .materialLabel { left: 1.25rem; font-size: .625rem; }
+.slide[data-rank="2"] .materialLabel { left: 1rem; font-size: .625rem; }
+.duality { position: absolute; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); background: #d9cfc1; }
+.joyce, .cazu { display: flex; flex-direction: column; justify-content: center; padding: 1rem; overflow: hidden; }
+.joyce { color: #403a31; background: #e7e1d5; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(.8rem, 7cqw, 3rem); letter-spacing: -.06em; line-height: 1; }
+.cazu { color: #f3f0ea; background: #4d5140; font-size: clamp(.75rem, 5cqw, 2rem); letter-spacing: -.04em; line-height: 1; }
+.cazu strong { font-size: 1.5em; font-weight: 600; text-transform: uppercase; }
+.dualityCross { position: absolute; left: 50%; top: 48%; transform: translate(-50%,-50%); color: #fffaf3; font-size: 2rem; }
+.navigation { position: relative; display: flex; align-items: center; justify-content: center; min-height: 44px; margin-top: .25rem; }
+.credit { position: absolute; left: .375rem; max-width: calc(50% - 5rem); font-size: .625rem; line-height: 1.5; color: var(--moss); }
+.credit a { text-decoration: underline; text-underline-offset: 3px; }
+.indicators { display: flex; align-items: center; }
+.indicators button { display: grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0 .25rem; cursor: pointer; }
+.indicators button > span { display: block; width: 22px; height: 5px; border-radius: 3px; background: var(--moss); opacity: .2; }
+.indicators button[aria-pressed="true"] > span { opacity: 1; }
+.indicators button:is(:hover,:focus-visible) > span { opacity: .8; }
 @media (max-width: 47.999rem) {
-  .stage { padding: 0.5rem; }
-  .previewFrame { width: 100%; height: clamp(16rem, 70vw, 22rem); }
-  .caption { grid-template-columns: 1fr; gap: 1rem; }
-  .navigation { flex-wrap: wrap; }
-  .controls { margin-left: auto; }
-  /* Reflow only the reading mode; the initial composition stays unchanged. */
-  .previewFrame[data-exploring="true"] {
-    height: clamp(16rem, 65svh, 32rem);
-    overflow-y: auto;
-    overflow-x: hidden;
-    overscroll-behavior: contain;
-  }
-  .previewFrame[data-exploring="true"] .previewContent {
-    display: block;
-    width: 100%;
-    min-height: 100%;
-    container-type: inline-size;
-  }
-  .previewFrame[data-exploring="true"] :is(.mockHeader, .mockHeroCopy > span:first-child, .mockCta, .mockSectionHeading > span, .mockGrid p, .mockClosing > span) {
-    font-size: max(14px, 0.875rem);
-  }
-  .previewFrame[data-exploring="true"] .mockHeader { flex-direction: column; align-items: flex-start; gap: 0.5rem; padding: 1rem; }
-  .previewFrame[data-exploring="true"] .heroPhoto { height: max(80cqw, 18rem); }
-  .previewFrame[data-exploring="true"] .mockHeroCopy { padding: 1rem; }
-  .previewFrame[data-exploring="true"] .mockHeroCopy > p { font-size: clamp(1.75rem, 8cqw, 2.5rem); }
-  .previewFrame[data-exploring="true"] .mockSectionHeading { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
-  .previewFrame[data-exploring="true"] .mockSectionHeading > p,
-  .previewFrame[data-exploring="true"] .mockClosing > p { font-size: 1.5rem; }
-  .previewFrame[data-exploring="true"] .mockGrid { grid-template-columns: 1fr; gap: 1.25rem; }
-  .previewFrame[data-exploring="true"] .cardPhoto { height: 60cqw; }
+  .carousel { --card-gap: .75rem; }
+  .cards { height: clamp(19rem, 80vw, 28rem); }
+  .slide[data-rank="0"], .slide[data-rank="1"], .slide[data-rank="2"], .cards[data-count="2"] .slide[data-rank] { width: 86%; height: 100%; top: 0; }
+  .slide[data-rank="0"] { left: 0; }
+  .slide[data-rank="1"], .cards[data-count="2"] .slide[data-rank="1"] { left: calc(86% + var(--card-gap)); }
+  .slide[data-rank="2"] { left: calc(172% + 2 * var(--card-gap)); }
+  .cards[data-count="1"] .slide { width: 100%; }
+  .slide[data-rank] .cardTitle { left: 1.25rem; bottom: 3.5rem; font-size: clamp(1.75rem, 7vw, 2.5rem); max-width: 12ch; }
+  .slide[data-rank] .materialLabel { left: 1.25rem; font-size: .6875rem; }
+  .badge { font-size: .625rem; }
+  .joyce { font-size: clamp(1.5rem, 7vw, 2.75rem); }
+  .cazu { font-size: clamp(1.25rem, 5vw, 2rem); }
+  .credit { position: static; max-width: 100%; text-align: center; order: 2; }
+  .navigation { flex-direction: column; gap: .25rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .previewFrame { transition: width 260ms var(--motion-ease), height 260ms var(--motion-ease); }
-  .slide[aria-hidden="false"][data-direction="next"] { animation: project-next 260ms var(--motion-ease) both; }
-  .slide[aria-hidden="false"][data-direction="previous"] { animation: project-previous 260ms var(--motion-ease) both; }
-  @keyframes project-next { from { opacity: 0.8; transform: translateX(14px); } to { opacity: 1; transform: translateX(0); } }
-  @keyframes project-previous { from { opacity: 0.8; transform: translateX(-14px); } to { opacity: 1; transform: translateX(0); } }
+  /* Three small cards: animating bounds preserves text proportions during reordering. */
+  .slide { transition: left 1050ms var(--gallery-ease), width 1050ms var(--gallery-ease), height 1050ms var(--gallery-ease), top 1050ms var(--gallery-ease); }
+  .cardTitle, .materialLabel { transition: font-size 1050ms var(--gallery-ease), left 1050ms var(--gallery-ease); }
+  .card { transition: box-shadow 425ms ease; }
+  .background { transition: transform 425ms var(--motion-ease); }
+  .card:is(:hover,:focus-visible) .background { transform: scale(1.035); }
+  .card:hover { box-shadow: 0 8px 20px #49372f26; }
+  .indicators button > span { transition: opacity 425ms ease; }
+}
+
+/* The split material carries Dualidade Criativa; the project name appears only once. */
+.slide[data-theme="duality"] .cardTitle { max-width: 16ch; bottom: 4rem; font-size: clamp(1.5rem, 3vw, 2.6rem); }
+.slide[data-theme="duality"][data-rank="1"] .cardTitle { font-size: clamp(1rem, 1.8vw, 1.6rem); }
+.slide[data-theme="duality"][data-rank="2"] .cardTitle { font-size: clamp(.8rem, 1.3vw, 1.15rem); }
+@media (max-width: 47.999rem) {
+  .slide[data-theme="duality"][data-rank] .cardTitle { font-size: clamp(1.5rem, 6vw, 2.25rem); }
 }
