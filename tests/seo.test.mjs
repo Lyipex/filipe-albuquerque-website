@@ -18,8 +18,8 @@ for (const [mode, context, index] of [
       const title = 'Filipe Albuquerque | Sites e Soluções Digitais';
       const description = 'Descrição preservada';
       const metadata = pageMetadata(title, description, '/');
-      assert.equal(metadata.metadataBase.href, 'https://filipealbuquerque.netlify.app/');
-      assert.equal(metadata.alternates.canonical, 'https://filipealbuquerque.netlify.app/');
+      assert.equal(metadata.metadataBase.href, 'https://filipealbuquerque.com.br/');
+      assert.equal(metadata.alternates.canonical, 'https://filipealbuquerque.com.br/');
       assert.equal(metadata.openGraph.url, metadata.alternates.canonical);
       assert.equal(metadata.title, title);
       assert.equal(metadata.openGraph.title, title);

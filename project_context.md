@@ -13,7 +13,7 @@ Portfólio profissional e canal de captação de pedidos de orçamento de Filipe
 - **Identidade operacional:** FA Web Studio, usada no nome do remetente e no cabeçalho dos e-mails de orçamento. A marca definitiva ainda está em avaliação.
 - **Nome interno original:** Marginália. Referências em documentos antigos são históricas; não justificam tratá-lo como marca pública atual ou substituir automaticamente a identidade pública por FA Web Studio.
 - **Contato público autorizado:** falbuquerqueah@gmail.com. A fonte de verdade da aplicação é `contactEmail` em `src/lib/site.ts`; `contactHref` deriva dela. Rodapé, privacidade e mensagens de indisponibilidade reutilizam essa configuração. O endereço neste documento é um registro da decisão atual, não outra configuração da aplicação.
-- **Origem canônica configurada:** https://filipealbuquerque.netlify.app, definida em `src/lib/seo.ts`. O código atual não consulta `SITE_URL`.
+- **Origem canônica configurada:** https://filipealbuquerque.com.br, definida em `src/lib/seo.ts`. O código atual não consulta `SITE_URL`.
 - **Serviços:** landing pages, sites institucionais, redesign e melhorias, chatbots. A oferta de chatbots não significa que exista um chatbot integrado ao próprio portfólio.
 
 O Gmail público é independente de `CONTACT_TO_EMAIL`, que controla o destinatário privado do formulário. Não consultar essa variável para descobrir ou confirmar um endereço público. A documentação registra Gmail para recebimento do formulário por confirmação do responsável; o valor privado não foi consultado nesta inspeção.

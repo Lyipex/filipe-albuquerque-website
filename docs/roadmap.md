@@ -11,7 +11,7 @@ Atualizado em 24/10/2026. Estas são entregas e pendências planejadas; não rep
 
 ## Crédito de desenvolvimento — opção contratual
 
-Para futuros sites de clientes, pode ser oferecido o crédito **“Desenvolvido por Filipe Albuquerque”**, com link para o portfólio em `https://filipealbuquerque.netlify.app`.
+Para futuros sites de clientes, pode ser oferecido o crédito **“Desenvolvido por Filipe Albuquerque”**, com link para o portfólio em `https://filipealbuquerque.com.br`.
 
 A inclusão depende de aprovação expressa na proposta/contrato e de aprovação da apresentação pelo cliente. Não inserir automaticamente, não exigir como obrigação geral e não usar como depoimento ou endosso. Conferir a URL do portfólio na entrega, caso ela tenha migrado.
 

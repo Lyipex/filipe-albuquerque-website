@@ -29,7 +29,7 @@ npm run start
 - `src/components/ui/`: bases reutilizáveis de interface, acessíveis pelo alias `@/components/ui` (estrutura compatível com o caminho de componentes do shadcn). O `carousel-1.tsx` adapta o Ark UI com rótulos em português; `ProjectGallery.tsx` aplica os projetos e os estilos em CSS Modules. Não é necessário inicializar o shadcn para usar este componente: TypeScript e Tailwind já estão configurados.
 - `tests/`: testes locais de contato e SEO.
 
-A integração Next.js da Netlify provisiona as funções. Não usar exportação estática, que removeria o endpoint. Domínio canônico: `https://filipealbuquerque.netlify.app`.
+A integração Next.js da Netlify provisiona as funções. Não usar exportação estática, que removeria o endpoint. Domínio canônico: `https://filipealbuquerque.com.br`.
 
 ## Documentação
 

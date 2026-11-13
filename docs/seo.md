@@ -4,7 +4,7 @@ Atualizado em 24/10/2026.
 
 A página principal usa `Filipe Albuquerque | Sites e Soluções Digitais`; a privacidade, `Privacidade | Filipe Albuquerque`. `og:site_name` usa a identidade pública completa.
 
-A origem `https://filipealbuquerque.netlify.app` está fixada em `src/lib/seo.ts`. `SITE_URL` não é consultada pelo código atual. Canonical, metadataBase, og:url, sitemap e referência no robots usam essa origem; previews não substituem a URL pública.
+A origem `https://filipealbuquerque.com.br` está fixada em `src/lib/seo.ts`. `SITE_URL` não é consultada pelo código atual. Canonical, metadataBase, og:url, sitemap e referência no robots usam essa origem; previews não substituem a URL pública.
 
 ## Indexação
 

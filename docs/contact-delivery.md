@@ -11,7 +11,7 @@ Cadastrar no contexto desejado e escopo **Functions** ou todos os escopos pela i
 | `RESEND_API_KEY` | Chave de envio com permissão no domínio autorizado. |
 | `CONTACT_FROM_EMAIL` | Remetente autorizado no Resend, sem display name. O servidor acrescenta `FA Web Studio`. |
 | `CONTACT_TO_EMAIL` | Destinatário válido, sem espaços extras; obrigatório e sem fallback. |
-| `CONTACT_ALLOWED_ORIGIN` | `https://filipealbuquerque.netlify.app`, sem barra final, caminho ou espaços. Previews exigem configuração isolada. |
+| `CONTACT_ALLOWED_ORIGIN` | `https://filipealbuquerque.com.br`, sem barra final, caminho ou espaços. Previews exigem configuração isolada. |
 | `CONTACT_HASH_SECRET` | Segredo aleatório estável com pelo menos 32 caracteres. |
 | `UPSTASH_REDIS_REST_URL` | URL HTTPS do banco, hostname terminado em `.upstash.io`, sem credenciais embutidas. |
 | `UPSTASH_REDIS_REST_TOKEN` | Token REST de leitura/escrita do mesmo banco. |
